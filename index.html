@@ -1,0 +1,1031 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azure Shores Wedding Venue - Luxury Beach Destination Weddings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+:root {
+--primary-color: #2563eb;
+--secondary-color: #0ea5e9;
+--accent-color: #f59e0b;
+--text-dark: #1f2937;
+--text-light: #6b7280;
+--bg-light: #f8fafc;
+--white: #ffffff;
+--sand: #f5f1eb;
+--ocean: #0891b2;
+--coral: #fb7185;
+--sage: #10b981;
+}
+body {
+font-family: 'Inter', sans-serif;
+line-height: 1.6;
+color: var(--text-dark);
+background-color: var(--white);
+}
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 2rem;
+}
+.section {
+padding: 5rem 0;
+}
+h1, h2, h3 {
+font-family: 'Playfair Display', serif;
+font-weight: 600;
+}
+.btn {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+padding: 1rem 2rem;
+background: var(--primary-color);
+color: var(--white);
+text-decoration: none;
+border-radius: 50px;
+font-weight: 500;
+transition: all 0.3s ease;
+border: none;
+cursor: pointer;
+font-size: 1rem;
+}
+.btn:hover {
+background: #1d4ed8;
+transform: translateY(-2px);
+box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+.btn-outline {
+background: transparent;
+color: var(--primary-color);
+border: 2px solid var(--primary-color);
+}
+.btn-outline:hover {
+background: var(--primary-color);
+color: var(--white);
+}
+.fade-in {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1s ease forwards;
+}
+@keyframes fadeInUp {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+.hero {
+height: 100vh;
+background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('https://readdy.ai/api/search-image?query=romantic%20bride%20and%20groom%20wedding%20couple%20embracing%20on%20pristine%20tropical%20beach%20during%20golden%20sunset%20with%20flowing%20white%20wedding%20dress%20crystal%20turquoise%20ocean%20waves%20and%20palm%20trees%20creating%20dreamy%20romantic%20atmosphere&width=1920&height=1080&seq=hero003&orientation=landscape');
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: var(--white);
+position: relative;
+}
+.hero-content {
+max-width: 800px;
+padding: 2rem;
+}
+.hero h1 {
+font-size: 4rem;
+margin-bottom: 1rem;
+font-weight: 700;
+}
+.hero p {
+font-size: 1.5rem;
+margin-bottom: 2rem;
+opacity: 0.9;
+}
+.about {
+background: var(--sand);
+}
+.about-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 4rem;
+align-items: center;
+}
+.about-text h2 {
+font-size: 2.5rem;
+margin-bottom: 1.5rem;
+color: var(--text-dark);
+}
+.about-text p {
+font-size: 1.1rem;
+color: var(--text-light);
+margin-bottom: 1.5rem;
+}
+.about-image {
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+.about-image img {
+width: 100%;
+height: 400px;
+object-fit: cover;
+object-position: center;
+}
+.highlights {
+padding: 6rem 0;
+}
+.highlights h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.highlights-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 2rem;
+}
+.highlight-card {
+position: relative;
+border-radius: 15px;
+overflow: hidden;
+height: 300px;
+cursor: pointer;
+transition: transform 0.3s ease;
+}
+.highlight-card:hover {
+transform: translateY(-10px);
+}
+.highlight-card img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+}
+.highlight-overlay {
+position: absolute;
+bottom: 0;
+left: 0;
+right: 0;
+background: linear-gradient(transparent, rgba(0,0,0,0.8));
+color: var(--white);
+padding: 2rem;
+transform: translateY(100%);
+transition: transform 0.3s ease;
+}
+.highlight-card:hover .highlight-overlay {
+transform: translateY(0);
+}
+.packages {
+background: var(--bg-light);
+padding: 6rem 0;
+}
+.packages h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.packages-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 2rem;
+}
+.package-card {
+background: var(--white);
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+transition: transform 0.3s ease;
+}
+.package-card:hover {
+transform: translateY(-5px);
+}
+.package-image {
+height: 250px;
+overflow: hidden;
+}
+.package-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+}
+.package-content {
+padding: 2rem;
+}
+.package-content h3 {
+font-size: 1.5rem;
+margin-bottom: 1rem;
+}
+.package-price {
+font-size: 2rem;
+font-weight: 700;
+color: var(--primary-color);
+margin-bottom: 1rem;
+}
+.package-features {
+list-style: none;
+margin-bottom: 2rem;
+}
+.package-features li {
+padding: 0.5rem 0;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+.package-features li i {
+color: var(--sage);
+}
+.gallery {
+padding: 6rem 0;
+}
+.gallery h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 1rem;
+}
+.gallery-item {
+position: relative;
+border-radius: 10px;
+overflow: hidden;
+cursor: pointer;
+transition: transform 0.3s ease;
+}
+.gallery-item:hover {
+transform: scale(1.05);
+}
+.gallery-item img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+object-position: center;
+}
+.services {
+background: var(--sand);
+padding: 6rem 0;
+}
+.services h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 2rem;
+}
+.service-card {
+background: var(--white);
+padding: 2rem;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+transition: transform 0.3s ease;
+}
+.service-card:hover {
+transform: translateY(-5px);
+}
+.service-icon {
+width: 80px;
+height: 80px;
+background: var(--primary-color);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto 1.5rem;
+color: var(--white);
+font-size: 2rem;
+}
+.service-card h3 {
+font-size: 1.3rem;
+margin-bottom: 1rem;
+}
+.testimonials {
+padding: 6rem 0;
+}
+.testimonials h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.testimonials-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 2rem;
+}
+.testimonial-card {
+background: var(--white);
+padding: 2rem;
+border-radius: 20px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+position: relative;
+}
+.testimonial-quote {
+font-size: 1.1rem;
+font-style: italic;
+margin-bottom: 1.5rem;
+color: var(--text-light);
+}
+.testimonial-author {
+display: flex;
+align-items: center;
+gap: 1rem;
+}
+.author-image {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+overflow: hidden;
+}
+.author-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+.author-info h4 {
+font-weight: 600;
+margin-bottom: 0.25rem;
+}
+.author-info p {
+color: var(--text-light);
+font-size: 0.9rem;
+}
+.destination {
+background: var(--bg-light);
+padding: 6rem 0;
+}
+.destination h2 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 3rem;
+}
+.destination-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+.destination-card {
+background: var(--white);
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.destination-image {
+height: 200px;
+overflow: hidden;
+}
+.destination-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+}
+.destination-content {
+padding: 1.5rem;
+}
+.destination-content h3 {
+margin-bottom: 0.5rem;
+}
+.booking {
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://readdy.ai/api/search-image?query=romantic%20beach%20sunset%20with%20golden%20light%20reflecting%20on%20calm%20ocean%20waves%20and%20silhouettes%20of%20palm%20trees%20creating%20perfect%20wedding%20backdrop%20atmosphere&width=1920&height=800&seq=booking001&orientation=landscape');
+background-size: cover;
+background-position: center;
+padding: 6rem 0;
+color: var(--white);
+}
+.booking-content {
+max-width: 600px;
+margin: 0 auto;
+text-align: center;
+}
+.booking h2 {
+font-size: 2.5rem;
+margin-bottom: 1rem;
+}
+.booking p {
+font-size: 1.1rem;
+margin-bottom: 3rem;
+opacity: 0.9;
+}
+.booking-form {
+background: rgba(255,255,255,0.95);
+padding: 2rem;
+border-radius: 20px;
+color: var(--text-dark);
+}
+.form-group {
+margin-bottom: 1.5rem;
+text-align: left;
+}
+.form-group label {
+display: block;
+margin-bottom: 0.5rem;
+font-weight: 500;
+}
+.form-group input,
+.form-group textarea,
+.form-group select {
+width: 100%;
+padding: 1rem;
+border: 2px solid #e5e7eb;
+border-radius: 10px;
+font-size: 1rem;
+transition: border-color 0.3s ease;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+outline: none;
+border-color: var(--primary-color);
+}
+.form-row {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 1rem;
+}
+.footer {
+background: var(--text-dark);
+color: var(--white);
+padding: 3rem 0 1rem;
+}
+.footer-content {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+margin-bottom: 2rem;
+}
+.footer-section h3 {
+margin-bottom: 1rem;
+}
+.footer-section p,
+.footer-section a {
+color: #9ca3af;
+text-decoration: none;
+margin-bottom: 0.5rem;
+display: block;
+}
+.footer-section a:hover {
+color: var(--white);
+}
+.social-links {
+display: flex;
+gap: 1rem;
+margin-top: 1rem;
+}
+.social-links a {
+width: 40px;
+height: 40px;
+background: var(--primary-color);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--white);
+transition: transform 0.3s ease;
+}
+.social-links a:hover {
+transform: translateY(-3px);
+}
+.footer-bottom {
+border-top: 1px solid #374151;
+padding-top: 1rem;
+text-align: center;
+color: #9ca3af;
+}
+.modal {
+display: none;
+position: fixed;
+z-index: 1000;
+left: 0;
+top: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.9);
+}
+.modal-content {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+max-width: 90%;
+max-height: 90%;
+}
+.modal-content img {
+width: 100%;
+height: auto;
+border-radius: 10px;
+}
+.close {
+position: absolute;
+top: 20px;
+right: 30px;
+color: var(--white);
+font-size: 40px;
+cursor: pointer;
+}
+@media (max-width: 768px) {
+.hero h1 {
+font-size: 2.5rem;
+}
+.hero p {
+font-size: 1.2rem;
+}
+.about-content {
+grid-template-columns: 1fr;
+gap: 2rem;
+}
+.form-row {
+grid-template-columns: 1fr;
+}
+.container {
+padding: 0 1rem;
+}
+}
+</style>
+</head>
+<body>
+<!-- Hero Section -->
+<section class="hero fade-in">
+<div class="hero-content">
+<h1>Azure Shores</h1>
+<p>Where Dreams Meet the Ocean</p>
+<a href="#packages" class="btn">Explore Wedding Packages</a>
+</div>
+</section>
+<!-- About Section -->
+<section class="about section">
+<div class="container">
+<div class="about-content">
+<div class="about-text">
+<h2>Your Perfect Beach Wedding Destination</h2>
+<p>Nestled along the pristine coastline of the Caribbean, Azure Shores offers an unparalleled wedding experience where luxury meets natural beauty. Our exclusive beachfront venue has been creating magical moments for couples from around the world since 2010.</p>
+<p>With crystal-clear turquoise waters as your backdrop and powdery white sand beneath your feet, every moment of your special day will be nothing short of extraordinary. Our dedicated team ensures that your beach wedding dreams become a breathtaking reality.</p>
+<a href="#booking" class="btn btn-outline">Plan Your Wedding</a>
+</div>
+<div class="about-image">
+<img src="https://readdy.ai/api/search-image?query=luxury%20beachfront%20wedding%20venue%20with%20elegant%20white%20pavilion%20and%20crystal%20clear%20turquoise%20ocean%20view%20surrounded%20by%20tropical%20palm%20trees%20and%20pristine%20sandy%20beach&width=600&height=400&seq=about001&orientation=landscape" alt="Azure Shores beachfront venue">
+</div>
+</div>
+</div>
+</section>
+<!-- Venue Highlights -->
+<section class="highlights section">
+<div class="container">
+<h2>Venue Highlights</h2>
+<div class="highlights-grid">
+<div class="highlight-card">
+<img src="https://readdy.ai/api/search-image?query=elegant%20beach%20wedding%20ceremony%20setup%20with%20white%20wooden%20chairs%20arranged%20in%20rows%20facing%20ocean%20with%20floral%20arch%20and%20tropical%20flowers%20decoration&width=400&height=300&seq=highlight001&orientation=landscape" alt="Ceremony Area">
+<div class="highlight-overlay">
+<h3>Oceanfront Ceremony</h3>
+<p>Exchange vows with the endless ocean as your witness</p>
+</div>
+</div>
+<div class="highlight-card">
+<img src="https://readdy.ai/api/search-image?query=luxury%20beach%20wedding%20reception%20setup%20with%20elegant%20round%20tables%20white%20linens%20and%20tropical%20centerpieces%20under%20string%20lights%20with%20ocean%20view&width=400&height=300&seq=highlight002&orientation=landscape" alt="Reception Space">
+<div class="highlight-overlay">
+<h3>Elegant Reception</h3>
+<p>Dine under the stars with panoramic ocean views</p>
+</div>
+</div>
+<div class="highlight-card">
+<img src="https://readdy.ai/api/search-image?query=breathtaking%20panoramic%20ocean%20view%20from%20luxury%20beach%20wedding%20venue%20with%20crystal%20clear%20turquoise%20water%20and%20tropical%20island%20scenery&width=400&height=300&seq=highlight003&orientation=landscape" alt="Ocean Views">
+<div class="highlight-overlay">
+<h3>Panoramic Views</h3>
+<p>360-degree views of pristine Caribbean waters</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wedding Packages -->
+<section class="packages section" id="packages">
+<div class="container">
+<h2>Wedding Packages</h2>
+<div class="packages-grid">
+<div class="package-card">
+<div class="package-image">
+<img src="https://readdy.ai/api/search-image?query=intimate%20beach%20wedding%20ceremony%20for%20small%20group%20with%20simple%20elegant%20setup%20white%20chairs%20and%20floral%20arch%20on%20pristine%20sandy%20beach&width=400&height=250&seq=package001&orientation=landscape" alt="Intimate Package">
+</div>
+<div class="package-content">
+<h3>Intimate Ceremony</h3>
+<div class="package-price">$8,500</div>
+<ul class="package-features">
+<li><i class="ri-check-line"></i> Up to 20 guests</li>
+<li><i class="ri-check-line"></i> Ceremony setup & coordination</li>
+<li><i class="ri-check-line"></i> Bridal bouquet & boutonniere</li>
+<li><i class="ri-check-line"></i> Professional photography (2 hours)</li>
+<li><i class="ri-check-line"></i> Champagne toast</li>
+</ul>
+<a href="#booking" class="btn">Choose Package</a>
+</div>
+</div>
+<div class="package-card">
+<div class="package-image">
+<img src="https://readdy.ai/api/search-image?query=elegant%20beach%20wedding%20celebration%20with%20medium%20sized%20guest%20group%20beautiful%20reception%20setup%20and%20tropical%20floral%20decorations%20on%20sandy%20beach&width=400&height=250&seq=package002&orientation=landscape" alt="Celebration Package">
+</div>
+<div class="package-content">
+<h3>Beach Celebration</h3>
+<div class="package-price">$15,900</div>
+<ul class="package-features">
+<li><i class="ri-check-line"></i> Up to 50 guests</li>
+<li><i class="ri-check-line"></i> Ceremony & reception coordination</li>
+<li><i class="ri-check-line"></i> Floral arrangements</li>
+<li><i class="ri-check-line"></i> Professional photography (4 hours)</li>
+<li><i class="ri-check-line"></i> Three-course dinner</li>
+<li><i class="ri-check-line"></i> Open bar (4 hours)</li>
+</ul>
+<a href="#booking" class="btn">Choose Package</a>
+</div>
+</div>
+<div class="package-card">
+<div class="package-image">
+<img src="https://readdy.ai/api/search-image?query=luxury%20beach%20wedding%20with%20large%20elegant%20setup%20grand%20floral%20arrangements%20multiple%20reception%20tables%20and%20sophisticated%20tropical%20decor%20on%20pristine%20beach&width=400&height=250&seq=package003&orientation=landscape" alt="Luxury Package">
+</div>
+<div class="package-content">
+<h3>Luxury Experience</h3>
+<div class="package-price">$28,500</div>
+<ul class="package-features">
+<li><i class="ri-check-line"></i> Up to 100 guests</li>
+<li><i class="ri-check-line"></i> Full wedding planning service</li>
+<li><i class="ri-check-line"></i> Premium floral & decor</li>
+<li><i class="ri-check-line"></i> Professional photography & videography</li>
+<li><i class="ri-check-line"></i> Gourmet five-course dinner</li>
+<li><i class="ri-check-line"></i> Premium open bar</li>
+<li><i class="ri-check-line"></i> Spa services for couple</li>
+</ul>
+<a href="#booking" class="btn">Choose Package</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery -->
+<section class="gallery section">
+<div class="container">
+<h2>Wedding Gallery</h2>
+<div class="gallery-grid">
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=beautiful%20beach%20wedding%20couple%20walking%20on%20sandy%20beach%20during%20golden%20sunset%20with%20flowing%20wedding%20dress%20and%20romantic%20atmosphere&width=600&height=400&seq=gallery001&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=beautiful%20beach%20wedding%20couple%20walking%20on%20sandy%20beach%20during%20golden%20sunset%20with%20flowing%20wedding%20dress%20and%20romantic%20atmosphere&width=300&height=250&seq=gallery001&orientation=landscape" alt="Beach wedding couple">
+</div>
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=stunning%20tropical%20floral%20arrangements%20with%20white%20orchids%20and%20palm%20leaves%20for%20beach%20wedding%20ceremony%20decoration&width=600&height=400&seq=gallery002&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=stunning%20tropical%20floral%20arrangements%20with%20white%20orchids%20and%20palm%20leaves%20for%20beach%20wedding%20ceremony%20decoration&width=300&height=250&seq=gallery002&orientation=landscape" alt="Floral arrangements">
+</div>
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=romantic%20beach%20wedding%20reception%20dinner%20setup%20with%20candles%20and%20tropical%20flowers%20under%20starlit%20sky%20with%20ocean%20backdrop&width=600&height=400&seq=gallery003&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=romantic%20beach%20wedding%20reception%20dinner%20setup%20with%20candles%20and%20tropical%20flowers%20under%20starlit%20sky%20with%20ocean%20backdrop&width=300&height=250&seq=gallery003&orientation=landscape" alt="Reception dinner">
+</div>
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=breathtaking%20golden%20sunset%20ceremony%20moment%20with%20wedding%20couple%20silhouetted%20against%20dramatic%20sky%20and%20calm%20ocean%20waves&width=600&height=400&seq=gallery004&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=breathtaking%20golden%20sunset%20ceremony%20moment%20with%20wedding%20couple%20silhouetted%20against%20dramatic%20sky%20and%20calm%20ocean%20waves&width=300&height=250&seq=gallery004&orientation=landscape" alt="Sunset ceremony">
+</div>
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=elegant%20beach%20wedding%20cake%20display%20with%20tropical%20flowers%20and%20ocean%20view%20background%20in%20luxury%20beach%20venue%20setting&width=600&height=400&seq=gallery005&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=elegant%20beach%20wedding%20cake%20display%20with%20tropical%20flowers%20and%20ocean%20view%20background%20in%20luxury%20beach%20venue%20setting&width=300&height=250&seq=gallery005&orientation=landscape" alt="Wedding cake">
+</div>
+<div class="gallery-item" onclick="openModal('https://readdy.ai/api/search-image?query=joyful%20beach%20wedding%20celebration%20with%20guests%20dancing%20on%20sandy%20beach%20under%20string%20lights%20with%20tropical%20atmosphere&width=600&height=400&seq=gallery006&orientation=landscape')">
+<img src="https://readdy.ai/api/search-image?query=joyful%20beach%20wedding%20celebration%20with%20guests%20dancing%20on%20sandy%20beach%20under%20string%20lights%20with%20tropical%20atmosphere&width=300&height=250&seq=gallery006&orientation=landscape" alt="Wedding celebration">
+</div>
+</div>
+</div>
+</section>
+<!-- Services -->
+<section class="services section">
+<div class="container">
+<h2>Services & Amenities</h2>
+<div class="services-grid">
+<div class="service-card">
+<img src="https://readdy.ai/api/search-image?query=elegant%20gourmet%20beach%20wedding%20catering%20setup%20with%20fresh%20seafood%20platters%20tropical%20fruits%20and%20fine%20dining%20presentation%20on%20ocean%20terrace&width=400&height=200&seq=service001&orientation=landscape" alt="Gourmet Catering" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+<h3>Gourmet Catering</h3>
+<p>Exquisite cuisine crafted by our award-winning chefs, featuring fresh local seafood and international flavors</p>
+</div>
+<div class="service-card">
+<img src="https://readdy.ai/api/search-image?query=professional%20wedding%20planning%20consultation%20meeting%20with%20elegant%20decor%20samples%20floral%20arrangements%20and%20venue%20layouts%20in%20luxury%20tropical%20setting&width=400&height=200&seq=service002&orientation=landscape" alt="Wedding Planning" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+<h3>Wedding Planning</h3>
+<p>Dedicated wedding coordinators to handle every detail, ensuring your special day is flawlessly executed</p>
+</div>
+<div class="service-card">
+<img src="https://readdy.ai/api/search-image?query=luxury%20oceanfront%20hotel%20suite%20with%20elegant%20tropical%20decor%20private%20balcony%20and%20stunning%20beach%20view%20for%20wedding%20guests%20accommodation&width=400&height=200&seq=service003&orientation=landscape" alt="Luxury Accommodations" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+<h3>Luxury Accommodations</h3>
+<p>Oceanfront suites and villas for you and your guests, featuring world-class amenities and stunning views</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="testimonials section">
+<div class="container">
+<h2>What Couples Say</h2>
+<div class="testimonials-grid">
+<div class="testimonial-card">
+<div class="testimonial-quote">
+"Azure Shores made our wedding absolutely magical. The oceanfront ceremony was breathtaking, and every detail was perfect. Our guests are still talking about how incredible the whole experience was."
+</div>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://readdy.ai/api/search-image?query=happy%20bride%20and%20groom%20couple%20portrait%20smiling%20on%20beach%20with%20wedding%20attire%20and%20tropical%20background%20professional%20photography%20style&width=120&height=120&seq=testimonial001&orientation=squarish" alt="Sarah & Michael">
+</div>
+<div class="author-info">
+<h4>Sarah & Michael Thompson</h4>
+<p>Married June 2023</p>
+</div>
+</div>
+</div>
+<div class="testimonial-card">
+<div class="testimonial-quote">
+"From the moment we contacted Azure Shores, we knew we were in excellent hands. The team went above and beyond to create our dream wedding. The sunset ceremony was pure perfection."
+</div>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://readdy.ai/api/search-image?query=elegant%20wedding%20couple%20portrait%20on%20beach%20with%20bride%20in%20flowing%20dress%20and%20groom%20in%20light%20suit%20with%20ocean%20sunset%20background&width=120&height=120&seq=testimonial002&orientation=squarish" alt="Emma & James">
+</div>
+<div class="author-info">
+<h4>Emma & James Rodriguez</h4>
+<p>Married September 2023</p>
+</div>
+</div>
+</div>
+<div class="testimonial-card">
+<div class="testimonial-quote">
+"We couldn't have asked for a more beautiful venue. The staff was incredibly professional, the food was outstanding, and the location is simply paradise. Highly recommend!"
+</div>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://readdy.ai/api/search-image?query=romantic%20wedding%20couple%20portrait%20laughing%20together%20on%20tropical%20beach%20with%20crystal%20clear%20water%20and%20palm%20trees%20in%20background&width=120&height=120&seq=testimonial003&orientation=squarish" alt="Lisa & David">
+</div>
+<div class="author-info">
+<h4>Lisa & David Chen</h4>
+<p>Married November 2023</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Destination Experience -->
+<section class="destination section">
+<div class="container">
+<h2>Destination Experience</h2>
+<div class="destination-grid">
+<div class="destination-card">
+<div class="destination-image">
+<img src="https://readdy.ai/api/search-image?query=pristine%20tropical%20beach%20with%20crystal%20clear%20turquoise%20water%20white%20sand%20and%20palm%20trees%20perfect%20for%20swimming%20and%20relaxation&width=400&height=200&seq=destination001&orientation=landscape" alt="Private Beaches">
+</div>
+<div class="destination-content">
+<h3>Private Beaches</h3>
+<p>Exclusive access to secluded beaches with pristine white sand and crystal-clear waters perfect for romantic strolls and photography.</p>
+</div>
+</div>
+<div class="destination-card">
+<div class="destination-image">
+<img src="https://readdy.ai/api/search-image?query=luxury%20tropical%20spa%20treatment%20pavilion%20with%20ocean%20view%20and%20natural%20elements%20for%20relaxation%20and%20wellness%20experiences&width=400&height=200&seq=destination002&orientation=landscape" alt="Spa & Wellness">
+</div>
+<div class="destination-content">
+<h3>Spa & Wellness</h3>
+<p>Rejuvenate with couples' massages and wellness treatments at our oceanfront spa, featuring natural therapies and stunning views.</p>
+</div>
+</div>
+<div class="destination-card">
+<div class="destination-image">
+<img src="https://readdy.ai/api/search-image?query=exciting%20water%20sports%20activities%20including%20snorkeling%20kayaking%20and%20sailing%20in%20tropical%20crystal%20clear%20ocean%20waters&width=400&height=200&seq=destination003&orientation=landscape" alt="Water Activities">
+</div>
+<div class="destination-content">
+<h3>Water Adventures</h3>
+<p>Explore the vibrant underwater world with snorkeling, diving, sailing, and other exciting water activities for you and your guests.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Form -->
+<section class="booking section" id="booking">
+<div class="container">
+<div class="booking-content">
+<h2>Start Planning Your Dream Wedding</h2>
+<p>Ready to create unforgettable memories? Contact us today to begin planning your perfect beach wedding at Azure Shores.</p>
+<form class="booking-form" id="bookingForm">
+<div class="form-row">
+<div class="form-group">
+<label for="firstName">First Name *</label>
+<input type="text" id="firstName" name="firstName" required>
+</div>
+<div class="form-group">
+<label for="lastName">Last Name *</label>
+<input type="text" id="lastName" name="lastName" required>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone">
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="weddingDate">Preferred Wedding Date</label>
+<input type="date" id="weddingDate" name="weddingDate">
+</div>
+<div class="form-group">
+<label for="guestCount">Expected Guest Count</label>
+<select id="guestCount" name="guestCount">
+<option value="">Select guest count</option>
+<option value="1-20">1-20 guests</option>
+<option value="21-50">21-50 guests</option>
+<option value="51-100">51-100 guests</option>
+<option value="100+">100+ guests</option>
+</select>
+</div>
+</div>
+<div class="form-group">
+<label for="package">Interested Package</label>
+<select id="package" name="package">
+<option value="">Select a package</option>
+<option value="intimate">Intimate Ceremony - $8,500</option>
+<option value="celebration">Beach Celebration - $15,900</option>
+<option value="luxury">Luxury Experience - $28,500</option>
+<option value="custom">Custom Package</option>
+</select>
+</div>
+<div class="form-group">
+<label for="message">Tell us about your dream wedding</label>
+<textarea id="message" name="message" rows="4" placeholder="Share your vision, special requests, or any questions you have..."></textarea>
+</div>
+<button type="submit" class="btn">Send Inquiry</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-content">
+<div class="footer-section">
+<h3>Azure Shores</h3>
+<p>Creating magical beach wedding experiences in paradise since 2010.</p>
+<div class="social-links">
+<a href="#"><i class="ri-facebook-fill"></i></a>
+<a href="#"><i class="ri-instagram-line"></i></a>
+<a href="#"><i class="ri-twitter-line"></i></a>
+<a href="#"><i class="ri-pinterest-line"></i></a>
+</div>
+</div>
+<div class="footer-section">
+<h3>Contact Information</h3>
+<p><i class="ri-map-pin-line"></i> Paradise Bay, Caribbean Islands</p>
+<p><i class="ri-phone-line"></i> +1 (555) 123-4567</p>
+<p><i class="ri-mail-line"></i> info@azureshores.com</p>
+<p><i class="ri-time-line"></i> Mon-Fri: 9AM-6PM EST</p>
+</div>
+<div class="footer-section">
+<h3>Wedding Services</h3>
+<a href="#packages">Wedding Packages</a>
+<a href="#services">Planning Services</a>
+<a href="#gallery">Photo Gallery</a>
+<a href="#booking">Book Consultation</a>
+</div>
+<div class="footer-section">
+<h3>Destination Info</h3>
+<a href="#">Getting Here</a>
+<a href="#">Accommodations</a>
+<a href="#">Local Attractions</a>
+<a href="#">Weather Guide</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2025 Azure Shores Wedding Venue. All rights reserved. | Privacy Policy | Terms of Service</p>
+</div>
+</div>
+</footer>
+<!-- Modal for Gallery -->
+<div id="imageModal" class="modal">
+<span class="close" onclick="closeModal()">&times;</span>
+<div class="modal-content">
+<img id="modalImage" src="" alt="Gallery Image">
+</div>
+</div>
+<script id="smooth-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetSection = document.querySelector(targetId);
+if (targetSection) {
+targetSection.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<script id="form-validation">
+document.addEventListener('DOMContentLoaded', function() {
+const form = document.getElementById('bookingForm');
+form.addEventListener('submit', function(e) {
+e.preventDefault();
+const firstName = document.getElementById('firstName').value.trim();
+const lastName = document.getElementById('lastName').value.trim();
+const email = document.getElementById('email').value.trim();
+if (!firstName || !lastName || !email) {
+alert('Please fill in all required fields.');
+return;
+}
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if (!emailRegex.test(email)) {
+alert('Please enter a valid email address.');
+return;
+}
+alert('Thank you for your inquiry! We will contact you within 24 hours to discuss your dream wedding.');
+form.reset();
+});
+});
+</script>
+<script id="gallery-modal">
+function openModal(imageSrc) {
+const modal = document.getElementById('imageModal');
+const modalImage = document.getElementById('modalImage');
+modal.style.display = 'block';
+modalImage.src = imageSrc;
+document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+const modal = document.getElementById('imageModal');
+modal.style.display = 'none';
+document.body.style.overflow = 'auto';
+}
+document.addEventListener('DOMContentLoaded', function() {
+const modal = document.getElementById('imageModal');
+modal.addEventListener('click', function(e) {
+if (e.target === modal) {
+closeModal();
+}
+});
+document.addEventListener('keydown', function(e) {
+if (e.key === 'Escape') {
+closeModal();
+}
+});
+});
+</script>
+<script id="scroll-animations">
+document.addEventListener('DOMContentLoaded', function() {
+const observerOptions = {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+};
+const observer = new IntersectionObserver(function(entries) {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.style.opacity = '1';
+entry.target.style.transform = 'translateY(0)';
+}
+});
+}, observerOptions);
+const animatedElements = document.querySelectorAll('.service-card, .package-card, .testimonial-card, .destination-card');
+animatedElements.forEach(el => {
+el.style.opacity = '0';
+el.style.transform = 'translateY(30px)';
+el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+observer.observe(el);
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+   
+</script>
+
+</body>
+</html>
